@@ -1,0 +1,267 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Navigation Menu</title>
+
+<style>
+
+/* Reset */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: 'Segoe UI', sans-serif;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+#navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:15px 40px;
+display:flex;
+justify-content:center;
+background:rgba(0,0,0,0.35);
+backdrop-filter: blur(8px);
+transition:0.3s;
+z-index:1000;
+}
+
+/* Navbar after scroll */
+
+#navbar.scrolled{
+background:#111;
+box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Menu */
+
+.menu{
+display:flex;
+list-style:none;
+gap:45px;
+}
+
+/* Links */
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:17px;
+font-weight:500;
+position:relative;
+padding-bottom:5px;
+}
+
+/* Underline animation */
+
+.menu a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#00e0ff;
+left:0;
+bottom:0;
+transition:0.3s;
+}
+
+.menu a:hover::after{
+width:100%;
+}
+
+.menu a:hover{
+color:#00e0ff;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 80px;
+min-height:100vh;
+}
+
+h1{
+margin-bottom:20px;
+font-size:36px;
+}
+
+p{
+max-width:800px;
+line-height:1.7;
+font-size:17px;
+}
+
+/* Sections with different colors */
+
+#home{
+background:linear-gradient(120deg,#4e54c8,#8f94fb);
+color:white;
+}
+
+#about{
+background:#f5f7fa;
+}
+
+#technology{
+background:white;
+}
+
+#future{
+background:#eef2f7;
+}
+
+#contact{
+background:#222;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav id="navbar">
+<ul class="menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#technology">Technology</a></li>
+<li><a href="#future">Future</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+
+<section id="home">
+<h1>Digital Technology and Modern Learning</h1>
+
+<p>
+Technology has significantly transformed the modern education system. 
+Digital platforms, virtual classrooms, and online learning tools allow 
+students to access knowledge from anywhere in the world. These 
+technologies improve accessibility, collaboration, and engagement 
+in education.
+</p>
+
+<p>
+Students today can attend lectures, complete assignments, and interact 
+with instructors through digital platforms. This makes learning more 
+flexible and interactive compared to traditional classroom methods.
+</p>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h1>About Digital Education</h1>
+
+<p>
+Digital education refers to the integration of technology into the 
+learning environment to enhance teaching and learning processes. 
+Educational institutions use various digital tools such as online 
+courses, learning management systems, and collaborative platforms 
+to deliver content efficiently.
+</p>
+
+<p>
+The adoption of digital education has increased rapidly due to the 
+growth of internet connectivity and smart devices. It allows learners 
+to study at their own pace and explore additional learning resources.
+</p>
+
+</section>
+
+<!-- TECHNOLOGY -->
+
+<section id="technology">
+
+<h1>Role of Technology</h1>
+
+<p>
+Technology enables innovative teaching methods that improve the 
+learning experience. Artificial intelligence can personalize learning 
+content, while data analytics can help educators track student progress 
+and performance.
+</p>
+
+<p>
+Virtual labs, interactive simulations, and educational applications 
+provide practical learning experiences that enhance understanding 
+of complex concepts.
+</p>
+
+</section>
+
+<!-- FUTURE -->
+
+<section id="future">
+
+<h1>Future of Learning</h1>
+
+<p>
+The future of education will rely heavily on emerging technologies 
+such as artificial intelligence, augmented reality, and virtual 
+reality. These tools will create immersive learning environments 
+where students can explore concepts through practical simulations.
+</p>
+
+<p>
+Educational institutions are increasingly adopting hybrid learning 
+models that combine traditional classroom teaching with digital 
+learning platforms.
+</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h1>Contact</h1>
+
+<p>
+For more information about digital learning technologies and 
+educational innovation, feel free to explore educational 
+research platforms and online learning communities.
+</p>
+
+<p>Email: info@digitallearning.com</p>
+<p>Phone: +91 9876543210</p>
+
+</section>
+
+<script>
+
+/* Change navbar style when scrolling */
+
+window.addEventListener("scroll", function(){
+
+const navbar = document.getElementById("navbar");
+
+if(window.scrollY > 50){
+navbar.classList.add("scrolled");
+}
+else{
+navbar.classList.remove("scrolled");
+}
+
+});
+
+</script>
+
+</body>
+</html>
+```
